@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.25.4](https://github.com/benjamn/recast/compare/v0.25.3...v0.25.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* **comments:** retain separated leading comments between statements ([#1593](https://github.com/benjamn/recast/issues/1593)) ([3e78bf6](https://github.com/benjamn/recast/commit/3e78bf65650d7c5aca17a0814d9d721fe06ddfc9))
+* **printer:** decide parentheses by precedence instead of special cases ([#1578](https://github.com/benjamn/recast/issues/1578)) ([3c87982](https://github.com/benjamn/recast/commit/3c87982f1f8f533e0d2e9409f5dcf269610d59f5))
+* **printer:** print the phase of `import defer` and `import source` ([#1596](https://github.com/benjamn/recast/issues/1596)) ([57267cf](https://github.com/benjamn/recast/commit/57267cfc1f6be4218b9e765782e7234883bd957d))
+
 ## [0.25.3](https://github.com/benjamn/recast/compare/v0.25.2...v0.25.3) (2026-12-28)
 
 
